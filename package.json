@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/jesusgm/random-id-gen#readme",
   "devDependencies": {
-    "jest": "^27.0.4",
-    "np": "^7.5.0"
+    "jest": "^27.5.1",
+    "np": "^7.7.0"
   }
 }
